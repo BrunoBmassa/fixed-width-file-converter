@@ -1,0 +1,29 @@
+# Configuração local (caminhos e link reais)
+.env
+linkURL.txt
+
+# Dados reais: nunca versionar
+*.txt
+*.csv
+*.xlsx
+*.xls
+!requirements.txt
+!exemplos/**
+
+# Saídas e logs
+saida/
+logs/
+*.log
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
