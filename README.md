@@ -2,6 +2,10 @@
 
 > **EN:** Python tool that converts fixed-width (positional) TXT files received daily from a bank into Excel spreadsheets ready for lookup and for feeding dashboards.
 
+![Antes e depois: o TXT posicional recebido do banco e o Excel gerado pelo processador.](docs/antes-depois.png)
+<sub>Antes e depois: o TXT posicional recebido do banco e o Excel gerado pelo processador.</sub>
+
+
 Converte arquivos TXT de **largura fixa** (posicionais), recebidos diariamente de um banco, em planilhas Excel prontas para consulta e para alimentar painéis.
 
 São quatro arquivos por dia: cadastro dos contratos, parcelas em aberto, pagamentos (baixas) e garantias. Na versão original eram quatro scripts quase idênticos. Aqui viraram **um único processador** e os layouts passaram a ser **configuração**: incluir um arquivo novo é só declarar os campos em `layouts.py`.
